@@ -1,9 +1,14 @@
 # Luyr
 
+![Status](https://img.shields.io/badge/status-descontinuado-red)
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.4.3-6DB33F?logo=springboot&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-23-ED8B00?logo=openjdk&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
 ![License](https://img.shields.io/badge/license-MIT-green)
+
+> ⚠️ **Este projeto foi descontinuado.** Ele não recebe mais atualizações,
+> correções de bugs nem suporte, e este repositório permanece público apenas
+> como referência e material de estudo.
 
 API REST de uma loja de roupas, desenvolvida como TCC do curso de Informática do IFPR.
 Ela gerencia clientes, endereços, produtos, carrinhos de compras e pedidos.
