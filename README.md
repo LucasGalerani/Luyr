@@ -6,16 +6,17 @@
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
-> ⚠️ **Este projeto foi descontinuado.** Ele não recebe mais atualizações,
-> correções de bugs nem suporte, e este repositório permanece público apenas
-> como referência e material de estudo.
+> ⚠️ **Este projeto foi descontinuado.** O tema do TCC mudou e este trabalho
+> não foi concluído: o projeto está **realmente incompleto** e não recebe mais
+> atualizações, correções de bugs nem suporte. Este repositório permanece
+> público apenas como referência e material de estudo.
 
 API REST de uma loja de roupas, desenvolvida como TCC do curso de Informática do IFPR.
 Ela gerencia clientes, endereços, produtos, carrinhos de compras e pedidos.
 
-O projeto é propositalmente simples e incompleto: serve para estudar Spring Boot,
-JPA e boas práticas de organização de código, sem pretensão de ser um e-commerce
-completo.
+**O projeto está incompleto.** Faltam funcionalidades esperadas de um e-commerce e
+ele não tem pretensão de ser uma aplicação pronta para produção. Serve para estudar
+Spring Boot, JPA e boas práticas de organização de código.
 
 ## Stack
 
